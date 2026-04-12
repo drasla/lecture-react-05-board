@@ -1,6 +1,6 @@
 import { BrowserRouter, Route, Routes } from "react-router";
-import Home from "./Home.tsx";
-import Detail from "./Detail.tsx";
+import Home from "./routes/Home.tsx";
+import Detail from "./routes/Detail.tsx";
 
 function App() {
     return (
